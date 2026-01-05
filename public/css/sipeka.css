@@ -1,0 +1,6 @@
+/* Simple SIPEKA styles to align with screenshot */
+body { background:#f3f6f9; }
+.sidebar { min-height:100vh; }
+.sidebar .nav-link { color:#cfd8dc; padding:8px 12px; }
+.card .card-footer { font-size:0.9rem; opacity:0.9 }
+.table td, .table th { vertical-align: middle; }
